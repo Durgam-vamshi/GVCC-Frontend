@@ -27,7 +27,9 @@ export default function App() {
           <AdminNavbarWrapper />
 
           <Routes>
-            <Route path="/" element={<Home />} />
+      
+
+<Route path="/" element={<Navigate to="/login" />} />
 
             <Route path="/products" element={<Home />} />
 
