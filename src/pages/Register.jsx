@@ -26,7 +26,7 @@ const Register = () => {
 
   const handleRegister = async () => {
     try {
-      const res = await api.post("/register", form);
+      const res = await api.post("/auth/register", form);
       setMsg(res.data.message);
     } catch (err) {
       setMsg(err.response?.data?.error || "Error");
